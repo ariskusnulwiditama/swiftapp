@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftapp}",
+            "name": "Debug swiftapp",
+            "target": "swiftapp",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug swiftapp"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:swiftapp}",
+            "name": "Release swiftapp",
+            "target": "swiftapp",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release swiftapp"
+        }
+    ]
+}
